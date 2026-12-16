@@ -1,0 +1,16 @@
+{
+    "id": "dummy",
+    "name": "dummy",
+    "author": "rm0",
+    "version": "1.0.0",
+    "description": null,
+    "category": "plugin",
+    "url": null,
+    "update_url": "https://pelican.dev/plugins/dummy/update.json",
+    "namespace": "Rm0\\Dummy",
+    "class": "DummyPlugin",
+    "panels": null,
+    "panel_version": null,
+    "api_version": 1,
+    "composer_packages": null
+}
